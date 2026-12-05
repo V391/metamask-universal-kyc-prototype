@@ -1,0 +1,16 @@
+{
+  "name": "metamask-universal-kyc-prototype",
+  "version": "1.0.0",
+  "description": "Prototype for MetaMask Passport Universal KYC onboarding flow",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "client": "cd client && npm start"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  }
+}
